@@ -1,5 +1,5 @@
 aaaaaaa要求を再度送ってみたよxxxxssssssss
-セットアップ
+セットアップfasdfas
 Web ブラウザーを使用して、[GitHub アカウント](https://www.github.com/)にサインインします。
 
 左側のメニュー ウィンドウで [新規] を選択して、新しいリポジトリを作成します。 [Create a new repository](新しいリポジトリを作成する) ページが表示されます。
